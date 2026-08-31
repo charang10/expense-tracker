@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+secret.key
+local-replica.db
+.env
+.vercel
